@@ -6,23 +6,23 @@
 <h3 align="center">Aspiring AI/ML Engineer | Machine Learning | Python | Data Science</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=00BFFF&center=true&vCenter=true&width=750&lines=Exploring+Artificial+Intelligence;Building+Machine+Learning+Solutions;Transforming+Data+Into+Insights;Learning+Deep+Learning+and+AI;Turning+Ideas+Into+Intelligent+Applications" alt="AI ML Typing Animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=00BFFF&center=true&vCenter=true&width=750&lines=Exploring+Artificial+Intelligence;Building+Machine+Learning+Solutions;Transforming+Data+Into+Insights;Learning+Deep+Learning+and+AI" alt="AI ML Typing Animation" />
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=RoshanS-Dev&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
-  <img src="https://img.shields.io/github/followers/RoshanS-Dev?label=Followers&style=flat&color=blue" alt="Followers" />
+  <img src="https://komarev.com/ghpvc/?username=RoshanS-Dev&label=Profile%20Views&color=0e75b6&style=flat" />
+  <img src="https://img.shields.io/github/followers/RoshanS-Dev?label=Followers&style=flat&color=blue" />
 </p>
 
 ---
 
 ## 👨‍💻 About Me
 
-I'm a third-year B.Tech Computer Science and Business Systems student at **JSPM's Rajarshi Shahu College of Engineering (RSCOE), Pune**, with a CGPA of **8.65/10**.
+I'm a third-year B.Tech Computer Science and Business Systems student at **JSPM's Rajarshi Shahu College of Engineering (RSCOE), Pune**, with a CGPA of **8.64/10**.
 
 I'm passionate about Artificial Intelligence, Machine Learning, Data Science and solving real-world problems through intelligent technologies.
 
-- 🤖 Currently learning and implementing Machine Learning algorithms.
+- 🤖 Learning and implementing Machine Learning algorithms.
 - 🧠 Exploring Artificial Intelligence and Deep Learning.
 - 🐍 Working with Python, NumPy, Pandas and Scikit-learn.
 - 📊 Practising Data Analysis, EDA and Model Evaluation.
@@ -38,17 +38,13 @@ I'm passionate about Artificial Intelligence, Machine Learning, Data Science and
 
 ### Programming Languages
 
-<p>
+<p align="center">
   <img src="https://skillicons.dev/icons?i=python,cpp,c" />
 </p>
 
 ### Machine Learning & Data Science
 
-<p>
-  <img src="https://skillicons.dev/icons?i=opencv" />
-</p>
-
-<p>
+<p align="center">
   <img src="https://img.shields.io/badge/Scikit--Learn-ML-orange?style=for-the-badge&logo=scikitlearn&logoColor=white" />
   <img src="https://img.shields.io/badge/Pandas-Data%20Analysis-150458?style=for-the-badge&logo=pandas" />
   <img src="https://img.shields.io/badge/NumPy-Scientific%20Computing-013243?style=for-the-badge&logo=numpy" />
@@ -73,7 +69,7 @@ I'm passionate about Artificial Intelligence, Machine Learning, Data Science and
 
 ### Databases & Development Tools
 
-<p>
+<p align="center">
   <img src="https://skillicons.dev/icons?i=mysql,mongodb,sqlite,git,github,linux,vscode,flask,react,nodejs" />
 </p>
 
@@ -90,7 +86,7 @@ I'm passionate about Artificial Intelligence, Machine Learning, Data Science and
 - Developed an OCR-based system to extract declarations from product packaging.
 - Applied image preprocessing techniques to improve OCR accuracy.
 - Improved OCR confidence from approximately 52% to 95%.
-- Validated extracted declarations against Legal Metrology (Packaged Commodities) Rules, 2011.
+- Validated extracted declarations against Legal Metrology Rules, 2011.
 - Generated automated PDF compliance reports.
 - Implemented a SHA-256 hash-chained, tamper-evident audit trail.
 
@@ -121,7 +117,7 @@ I'm passionate about Artificial Intelligence, Machine Learning, Data Science and
 
 ---
 
-## 🧩 Problem Solving & DSA
+## 🧩 LeetCode & Contribution Arcade
 
 <p align="center">
   <a href="https://leetcode.com/u/Roshan_Shaikh21/">
@@ -145,6 +141,16 @@ Topics I practise:
 - Arrays and Strings
 - Two Pointers
 - Divide and Conquer
+
+### 👾 Pac-Man Contribution Game
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/RoshanS-Dev/RoshanS-Dev/output/pacman-contribution-graph-dark.svg" alt="Pac-Man Contribution Graph" width="100%" />
+</p>
+
+<p align="center">
+  <i>Pac-Man eating my GitHub contributions!</i>
+</p>
 
 ---
 
@@ -173,7 +179,7 @@ Topics I practise:
 - 🤖 Microsoft AI-901 – AI Fundamentals.
 - 🐧 Red Hat Certification – Linux (RH123-RHA).
 - 🇯🇵 Japanese Language Certification.
-- 💻 450+ LeetCode problems solved.
+- 💻 370+ LeetCode problems solved.
 
 ---
 
@@ -199,6 +205,4 @@ Topics I practise:
 
 <h3 align="center">Building Intelligence. Solving Problems. Creating Impact. 🚀</h3>
 
-<p align="center">
-  Thanks for visiting my profile!
-</p>
+<p align="center">Thanks for visiting my profile!</p>
