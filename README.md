@@ -1,6 +1,6 @@
 
 <h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=35&duration=3000&pause=1000&color=00BFFF&center=true&vCenter=true&width=800&height=80&lines=Hi%2C+I'm+Roshan+Shaikh&cursorChar=_&cursorColor=00BFFF" alt="Hi, I'm Roshan Shaikh" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=35&duration=3000&pause=1000&color=FFFFFF&center=true&vCenter=true&width=800&height=80&lines=Roshan+Shaikh&cursorChar=_&cursorColor=00BFFF" alt="Roshan Shaikh" />
 </h1>
 
 <h3 align="center">Aspiring AI/ML Engineer | Machine Learning | Python | Data Science</h3>
