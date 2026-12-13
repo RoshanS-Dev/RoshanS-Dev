@@ -179,7 +179,7 @@ Topics I practise:
 - 🤖 Microsoft AI-901 – AI Fundamentals.
 - 🐧 Red Hat Certification – Linux (RH123-RHA).
 - 🇯🇵 Japanese Language Certification.
-- 💻 370+ LeetCode problems solved.
+- 💻 450+ LeetCode problems solved.
 
 ---
 
