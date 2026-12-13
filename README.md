@@ -18,7 +18,7 @@
 
 ## 👨‍💻 About Me
 
-I'm a third-year B.Tech Computer Science and Business Systems student at **JSPM's Rajarshi Shahu College of Engineering (RSCOE), Pune**, with a CGPA of **8.64/10**.
+I'm a third-year B.Tech Computer Science and Business Systems student at **JSPM's Rajarshi Shahu College of Engineering (RSCOE), Pune**, with a CGPA of **8.65/10**.
 
 I'm passionate about Artificial Intelligence, Machine Learning, Data Science and solving real-world problems through intelligent technologies.
 
@@ -131,7 +131,7 @@ I'm passionate about Artificial Intelligence, Machine Learning, Data Science and
   </a>
 </p>
 
-**370+ C++ problems solved on LeetCode**, with additional Python and MySQL solutions.
+**450+ C++ problems solved on LeetCode**, with additional Python and MySQL solutions.
 
 Topics I practise:
 
