@@ -1,10 +1,12 @@
 
-# Hi, I'm Roshan Shaikh 👋
+<h1 align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=35&duration=3000&pause=1000&color=00BFFF&center=true&vCenter=true&width=800&height=80&lines=Hi%2C+I'm+Roshan+Shaikh&cursorChar=_&cursorColor=00BFFF" alt="Hi, I'm Roshan Shaikh" />
+</h1>
 
 <h3 align="center">Aspiring AI/ML Engineer | Machine Learning | Python | Data Science</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00BFFF&center=true&vCenter=true&width=750&lines=Exploring+Artificial+Intelligence;Building+Machine+Learning+Solutions;Transforming+Data+Into+Insights;Learning+Deep+Learning+and+AI;Turning+Ideas+Into+Intelligent+Applications" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=00BFFF&center=true&vCenter=true&width=750&lines=Exploring+Artificial+Intelligence;Building+Machine+Learning+Solutions;Transforming+Data+Into+Insights;Learning+Deep+Learning+and+AI;Turning+Ideas+Into+Intelligent+Applications" alt="AI ML Typing Animation" />
 </p>
 
 <p align="center">
@@ -16,7 +18,7 @@
 
 ## 👨‍💻 About Me
 
-I'm a third-year B.Tech Computer Science and Business Systems student at **JSPM's Rajarshi Shahu College of Engineering (RSCOE), Pune**, with a CGPA of **8.64/10**.
+I'm a third-year B.Tech Computer Science and Business Systems student at **JSPM's Rajarshi Shahu College of Engineering (RSCOE), Pune**, with a CGPA of **8.65/10**.
 
 I'm passionate about Artificial Intelligence, Machine Learning, Data Science and solving real-world problems through intelligent technologies.
 
@@ -171,7 +173,7 @@ Topics I practise:
 - 🤖 Microsoft AI-901 – AI Fundamentals.
 - 🐧 Red Hat Certification – Linux (RH123-RHA).
 - 🇯🇵 Japanese Language Certification.
-- 💻 370+ LeetCode problems solved.
+- 💻 450+ LeetCode problems solved.
 
 ---
 
