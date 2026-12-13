@@ -163,21 +163,9 @@ Topics:
 
 ## Connect With Me
 
-\<p align="center">
-&#x20; \<a href="[https://www.linkedin.com/in/roshan-shaikh-0bab59343/](https://www.linkedin.com/in/roshan-shaikh-0bab59343/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)" />
-&#x20; \</a>
-&#x20; \<a href="[https://github.com/RoshanS-Dev](https://github.com/RoshanS-Dev)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge\&logo=github)" />
-&#x20; \</a>
-&#x20; \<a href="[https://leetcode.com/u/Roshan_Shaikh21/](https://leetcode.com/u/Roshan_Shaikh21/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LeetCode-Profile-orange?style=for-the-badge&logo=leetcode](https://img.shields.io/badge/LeetCode-Profile-orange?style=for-the-badge\&logo=leetcode)" />
-&#x20; \</a>
-\</p>
+\<p align="center">   \<a href="[https://www.linkedin.com/in/roshan-shaikh-0bab59343/](https://www.linkedin.com/in/roshan-shaikh-0bab59343/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)" />   \</a>   \<a href="[https://github.com/RoshanS-Dev](https://github.com/RoshanS-Dev)">     \<img src="[https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge\&logo=github)" />   \</a>   \<a href="[https://leetcode.com/u/Roshan_Shaikh21/](https://leetcode.com/u/Roshan_Shaikh21/)">     \<img src="[https://img.shields.io/badge/LeetCode-Profile-orange?style=for-the-badge&logo=leetcode](https://img.shields.io/badge/LeetCode-Profile-orange?style=for-the-badge\&logo=leetcode)" />   \</a> \</p>
 
-\<p align="center">
-&#x20; \<a href="mailto\:roshaikh21\@gmail.com">roshaikh21\@gmail.com\</a>
-\</p>
+\<p align="center">   \<a href="mailto\:roshaikh21\@gmail.com">roshaikh21\@gmail.com\</a> \</p>
 
 ---
 
